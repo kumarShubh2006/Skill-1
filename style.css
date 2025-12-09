@@ -1,0 +1,111 @@
+.parent{
+    background-color: white;
+    display: grid;
+    height: 100vh;
+    grid-template-columns:  10% 80% 10% ;
+    grid-template-rows: 5% 90% 5% ;
+}
+.header{
+    background-color: rgb(31, 125, 125);
+    grid-row: 1/2;
+    grid-column: 1/4;
+    text-align: center;
+    color: white
+}
+.left{
+    background-color: rgb(31, 125, 125);
+    grid-row: 2/3;
+    grid-column: 1/2;
+}
+.right{
+    background-color: rgb(31, 125, 125);
+    grid-row: 2/3;
+    grid-column: 3/4;
+}
+.middle{
+    background-color: white(31, 125, 125);
+    grid-row: 2/3;
+    grid-column: 2/2;
+}
+.footer{
+ background-color: rgb(31, 125, 125);
+    grid-row: 3/4;
+    grid-column: 1/4;
+}
+.container{
+   height: 350px;
+   background-color: rgb(230, 255, 250);
+   margin: 0; 
+   display: flexbox;   
+   display: flex;
+   justify-content: space-between;   /* space between text + image */             /* vertically align items */
+}
+.textbox p{
+    margin: 0;
+    padding-top: 4px;
+    color: blueviolet;
+    font-size: 80px;
+    font-family: 'Times New Roman', Times, serif  ;
+    text-align: left;
+}
+.textbox span{
+     margin: 2px;
+     font-size: 18px;
+     font-style: normal;
+     font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.btn{
+    margin-left: 90px;
+    margin-top: 53px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    border-radius: 4px;
+    padding: 10px;
+    background-color: blue;
+    color: white;
+}
+.image{
+    display: flexbox;
+}
+.about{
+    height: 180px;
+    width: 460px;
+    background-color: aqua;
+    margin-left: 590px;
+    padding: 7px;
+    margin-top: 20px;
+    border-radius: 4px;
+}
+.about p{
+    font-weight: bold;
+    font-size: 20px;
+}
+.about span{
+    font-size: 18px;
+}
+.icons{
+    width: fit-content;
+    height: fit-content;
+    background-color: azure;
+    margin: 5px;
+}
+.icons p{
+    font-weight: bold;
+    text-decoration-line: underline;
+}
+
+a{
+    text-decoration: none;
+    font-weight: bold;
+    margin-right: 8px;
+}
+a:hover{
+    color: brown;
+}
+
+a:link{
+    color: darkblue;
+}
+a:visited{
+    color:black
+}
+
